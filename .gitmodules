@@ -1,0 +1,12 @@
+[submodule "Documents"]
+	path = Documents
+	url = ./Documents
+[submodule "Firmware"]
+	path = Firmware
+	url = ./Firmware
+[submodule "Hardware"]
+	path = Hardware
+	url = ./Hardware
+[submodule "Software"]
+	path = Software
+	url = ./Software
